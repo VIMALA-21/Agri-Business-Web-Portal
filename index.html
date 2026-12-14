@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Portal for Agri Business</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #e8f5e9; text-align: center; padding-top: 50px; }
+        .box { background: white; width: 380px; margin: auto; padding: 25px; border-radius: 10px; box-shadow: 0px 0px 10px #aaa; }
+        h2 { color: #2e7d32; }
+        input, select, button { width: 90%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc; }
+        button { background-color: #2e7d32; color: white; font-weight: bold; cursor: pointer; border: none; }
+        button:hover { background-color: #1b5e20; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Online Portal for Agri Business</h2>
+        <p>Certified Seeds, Medicines & Crop Advisory</p>
+        <form action="loginCheck.jsp" method="post">
+            <input type="text" name="username" placeholder="Enter Your Name" required>
+            <select name="role">
+                <option value="farmer">Login as Farmer</option>
+                <option value="admin">Login as Admin</option>
+            </select>
+            <button type="submit">Enter Portal</button>
+        </form>
+    </div>
+</body>
+</html>
